@@ -28,7 +28,7 @@ jobs:
 
       - name: Ekstrak dan build APK
         run: |
-          unzip -q VarioRaceTimer_Project.zip -d project
+          unzip -q 'VarioRaceTimer_Project(1).zip' -d project
           SETTINGS=$(find project -name settings.gradle -o -name settings.gradle.kts | head -n 1)
           if [ -z "$SETTINGS" ]; then
             echo "File settings.gradle tidak ditemukan"
